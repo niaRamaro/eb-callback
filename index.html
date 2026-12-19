@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-nv5lTvJMtKqT4lFhAeRv1CvewMWq4vVO0b/OOIku4FE='; style-src 'unsafe-inline'">
+<title>Retour vers l'application locale</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #15161c; color: #ecebf5; padding: 40px; line-height: 1.5 }
+  a { color: #bba9f7 } code { background: #252632; padding: 2px 6px; border-radius: 6px; word-break: break-all }
+</style>
+</head>
+<body>
+<h2>Retour vers l'application locale…</h2>
+<p id="msg">Redirection vers <code>127.0.0.1</code> en cours.</p>
+<script>
+// Page de rebond pour Enable Banking : aucune donnée n'est stockée ni envoyée ailleurs.
+// Elle renvoie seulement code / state / error vers le petit serveur temporaire de « sync link » sur ce PC.
+(function () {
+  var src = new URLSearchParams(location.search), dst = new URLSearchParams();
+  ["code", "state", "error", "error_description"].forEach(function (k) {
+    var v = src.get(k);
+    if (v !== null) dst.set(k, v);
+  });
+  var target = "http://127.0.0.1:8788/consent/callback?" + dst.toString();
+  history.replaceState(null, "", location.pathname); // retire le code de l'historique
+  var msg = document.getElementById("msg");
+  msg.textContent = "Si rien ne se passe, clique sur ce lien (la commande « sync link » doit être en cours) : ";
+  var a = document.createElement("a");
+  a.href = target;
+  a.textContent = "revenir à l'application";
+  msg.appendChild(a);
+  location.replace(target);
+})();
+</script>
+</body>
+</html>
