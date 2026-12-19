@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'">
+<title>Politique de confidentialité – Finances perso</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité</h1>
+<p class="meta">Application « Finances perso » · Dernière mise à jour : 19 décembre 2026</p>
+
+<p class="summary"><strong>English summary.</strong> “Finances perso” is a private, non-commercial budgeting tool
+used by a single person, its owner, to aggregate their own bank accounts. Account data obtained through
+Enable Banking is stored only on the owner's personal computer. It is never sold, shared, or sent to any other
+server. This website only hosts a redirect page and collects no data.</p>
+
+<h2>1. Qui est concerné</h2>
+<p>« Finances perso » est une application personnelle et non commerciale, utilisée uniquement par son
+propriétaire (compte GitHub <a href="https://github.com/niaRamaro">niaRamaro</a>) pour suivre ses propres
+comptes bancaires. Elle n'est pas proposée au public. Le propriétaire est à la fois l'utilisateur et le
+responsable du traitement de ses propres données.</p>
+
+<h2>2. Données traitées</h2>
+<p>Après le consentement explicite du titulaire auprès de sa banque, l'application reçoit, via le prestataire
+agréé Enable Banking, les données des comptes liés (BNP Paribas, BoursoBank, Revolut) :</p>
+<ul>
+  <li>identifiants et caractéristiques des comptes (nom du compte, IBAN, devise) ;</li>
+  <li>opérations : date, montant, libellé, contrepartie, statut, code catégorie du commerçant ;</li>
+  <li>informations techniques sur le consentement (identifiant de session, date d'expiration).</li>
+</ul>
+<p>Aucune donnée d'authentification bancaire (identifiant, mot de passe, code) n'est vue ni conservée par
+l'application : l'authentification se fait directement sur les pages de la banque.</p>
+
+<h2>3. Finalité</h2>
+<p>Les données servent uniquement à afficher au titulaire un tableau de bord de ses entrées, dépenses et
+épargne, et à classer ses opérations par catégorie. Elles ne servent à aucune publicité, aucun profilage
+commercial ni aucune décision automatisée.</p>
+
+<h2>4. Où sont stockées les données</h2>
+<p>Les données sont enregistrées dans une base locale (SQLite) sur l'ordinateur personnel du propriétaire.
+L'application ne fonctionne qu'en local (<code>127.0.0.1</code>) : elle n'a pas de serveur en ligne et
+n'envoie les données nulle part. La clé privée qui permet d'interroger Enable Banking reste elle aussi sur cet
+ordinateur.</p>
+
+<h2>5. Partage</h2>
+<p>Les données ne sont ni vendues, ni louées, ni communiquées à des tiers. Les seuls intervenants sont :</p>
+<ul>
+  <li><strong>les banques</strong> du titulaire, qui fournissent les données ;</li>
+  <li><strong>Enable Banking Oy</strong> (Finlande), prestataire de services d'information sur les comptes,
+    qui transmet les données entre la banque et l'application, selon sa propre
+    <a href="https://enablebanking.com/privacy/">politique de confidentialité</a>.</li>
+</ul>
+
+<h2>6. Ce site</h2>
+<p>Ce site (<code>niaramaro.github.io/eb-callback</code>) ne contient que des pages statiques : une page de
+redirection, cette politique et les conditions d'utilisation. Il n'utilise ni cookie, ni outil de mesure
+d'audience, ni formulaire. La page de redirection renvoie immédiatement le navigateur vers l'application
+locale du titulaire sans rien enregistrer. L'hébergeur, GitHub, peut conserver des journaux techniques
+(adresse IP, par exemple) selon sa
+<a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité</a>.</p>
+
+<h2>7. Durée de conservation</h2>
+<p>L'accès aux comptes dure au maximum la durée du consentement donné à la banque, en général 180 jours,
+puis il doit être renouvelé. Les opérations déjà récupérées restent dans la base locale tant que le
+propriétaire les conserve. Il peut les supprimer à tout moment en effaçant la base.</p>
+
+<h2>8. Révocation et droits</h2>
+<p>Le consentement peut être retiré à tout moment, auprès de la banque ou d'Enable Banking. L'application
+cesse alors de recevoir des données. Conformément au RGPD, le titulaire dispose des droits d'accès, de
+rectification, d'effacement, de limitation et d'opposition. Comme il est le seul utilisateur et que les
+données sont sur son propre ordinateur, il les exerce directement. Toute réclamation peut être adressée à la
+<a href="https://www.cnil.fr/">CNIL</a>.</p>
+
+<h2>9. Contact</h2>
+<p>Pour toute question sur cette politique : <a href="https://github.com/niaRamaro/eb-callback/issues">ouvrir
+un ticket sur le dépôt GitHub</a>.</p>
+
+<nav><a href="terms.html">Conditions d'utilisation</a></nav>
+</main>
+</body>
+</html>

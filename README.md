@@ -8,3 +8,4 @@ où la commande `sync link` attend sur le PC.
 
 - Aucun secret, aucun stockage, aucune requête vers un tiers (CSP `default-src 'none'`).
 - Le code seul est inutile : l'échanger contre une session exige un JWT signé avec une clé privée qui reste sur le PC.
+- [Politique de confidentialité](https://niaramaro.github.io/eb-callback/privacy.html) et [conditions d'utilisation](https://niaramaro.github.io/eb-callback/terms.html) de l'application, exigées par Enable Banking.

@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; background: #15161c; color: #ecebf5; margin: 0; line-height: 1.6 }
+main { max-width: 760px; margin: 0 auto; padding: 40px 24px 60px }
+h1 { font-size: 26px; margin-bottom: 4px } h2 { font-size: 18px; margin-top: 32px; color: #bba9f7 }
+.meta { color: #74748a; font-size: 14px } a { color: #bba9f7 }
+code { background: #252632; padding: 2px 6px; border-radius: 6px }
+.summary { background: #1d1e26; border-radius: 14px; padding: 14px 18px; color: #a3a3b8; font-size: 14px }
+nav { margin-top: 40px; font-size: 14px; color: #74748a }
